@@ -67,7 +67,7 @@ Oppure copia semplicemente `SKILL.md` + `frameworks/` + `schemas/` nella directo
 
 ## Want it done for you?
 
-Questo repo è la **metodologia aperta**. Se preferisci avere un'**API automatizzata e ospitata** — audit, contenuti GEO/SEO e auto-fix che inietta meta ottimizzati all'edge, senza configurazione — vai su **[1wayseo.com](https://1wayseo.com)**.
+Questo repo è la **metodologia aperta**. Se vuoi controllare una singola pagina web, accedi a **[SEOHelp](https://seohelp.zhenheai.com)** ed esegui un audit della pagina.
 
 ---
 

@@ -67,7 +67,7 @@ npx skills add zhenheco/content-flywheel-skills
 
 ## चाहते हैं कि यह आपके लिए हो जाए?
 
-यह repo **ओपन पद्धति** है। यदि आप इसके बजाय एक **automated, hosted API** चाहते हैं — audits, GEO/SEO कंटेंट, और auto-fix जो optimized meta को edge पर inject करता है, बिना किसी setup के — तो जाएं **[1wayseo.com](https://1wayseo.com)** पर।
+यह repo **ओपन पद्धति** है। यदि आप किसी एक वेब पेज की जाँच करना चाहते हैं, तो **[SEOHelp](https://seohelp.zhenheai.com)** पर साइन इन करें और उस पेज का ऑडिट करें।
 
 ---
 

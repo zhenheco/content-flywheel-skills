@@ -67,7 +67,7 @@ Of kopieer gewoon `SKILL.md` + `frameworks/` + `schemas/` naar de skills-map van
 
 ## Wil je het voor je laten doen?
 
-Deze repo is de **open methodologie**. Als je liever een **geautomatiseerde, gehoste API** hebt — audits, GEO/SEO-content en automatische correctie die geoptimaliseerde meta aan de edge injecteert, zonder installatie — ga dan naar **[1wayseo.com](https://1wayseo.com)**.
+Deze repo is de **open methodologie**. Wil je één webpagina controleren, log dan in bij **[SEOHelp](https://seohelp.zhenheai.com)** en voer een audit van die pagina uit.
 
 ---
 

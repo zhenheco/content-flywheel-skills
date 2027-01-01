@@ -67,7 +67,7 @@ Oder kopiere einfach `SKILL.md` + `frameworks/` + `schemas/` in das Skills-Verze
 
 ## Soll es für dich erledigt werden?
 
-Dieses Repo ist die **offene Methodik**. Wenn du lieber eine **automatisierte, gehostete API** hättest — Audits, GEO/SEO-Content und Auto-Fix, der optimierte Meta-Daten am Edge einfügt, ganz ohne Setup — dann geh zu **[1wayseo.com](https://1wayseo.com)**.
+Dieses Repo ist die **offene Methodik**. Wenn du eine einzelne Webseite prüfen möchtest, melde dich bei **[SEOHelp](https://seohelp.zhenheai.com)** an und führe dort ein Audit für sie durch.
 
 ---
 

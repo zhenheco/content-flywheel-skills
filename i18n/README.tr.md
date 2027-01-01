@@ -67,7 +67,7 @@ Ya da sadece `SKILL.md` + `frameworks/` + `schemas/` dosyalarını ajanınızın
 
 ## Sizin için yapılmasını mı istiyorsunuz?
 
-Bu depo **açık metodolojidir**. Bunun yerine **otomatik, barındırılan bir API** tercih ediyorsanız — denetimler, GEO/SEO içeriği ve optimize edilmiş meta etiketleri uç noktada (edge) enjekte eden otomatik düzeltme, kurulum gerekmez — şuraya gidin: **[1wayseo.com](https://1wayseo.com)**.
+Bu depo **açık metodolojidir**. Tek bir web sayfasını kontrol etmek isterseniz **[SEOHelp](https://seohelp.zhenheai.com)** sitesinde oturum açın ve o sayfa için bir denetim çalıştırın.
 
 ---
 

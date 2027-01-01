@@ -67,7 +67,7 @@ npx skills add zhenheco/content-flywheel-skills
 
 ## 想要我們幫你搞定？
 
-這個 repo 是 **開放方法論**。如果你寧願擁有一個 **自動化、託管的 API**——稽核、GEO/SEO 內容，以及在邊緣注入最佳化 meta 的自動修復，無需任何設定——請前往 **[1wayseo.com](https://1wayseo.com)**。
+這個 repo 是 **開放方法論**。如果你想檢查單一網頁，請登入 **[SEOHelp](https://seohelp.zhenheai.com)**，為該網頁進行健檢。
 
 ---
 

@@ -67,7 +67,7 @@ npx skills add zhenheco/content-flywheel-skills
 
 ## 代わりにやってほしいですか？
 
-このリポジトリは**オープンな方法論**です。むしろ**自動化されたホスト型 API** — 監査、GEO/SEO コンテンツ、そして最適化されたメタをエッジで注入する自動修正、セットアップ不要 — が欲しい場合は、**[1wayseo.com](https://1wayseo.com)** へどうぞ。
+このリポジトリは**オープンな方法論**です。単一のウェブページをチェックしたい場合は、**[SEOHelp](https://seohelp.zhenheai.com)** にログインして、そのページの診断を実行してください。
 
 ---
 

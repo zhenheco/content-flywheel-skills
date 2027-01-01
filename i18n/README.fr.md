@@ -67,7 +67,7 @@ Ou copiez simplement `SKILL.md` + `frameworks/` + `schemas/` dans le répertoire
 
 ## Vous préférez qu'on le fasse pour vous ?
 
-Ce dépôt est la **méthodologie ouverte**. Si vous préférez disposer d'une **API hébergée et automatisée** — audits, contenu GEO/SEO et correction automatique qui injecte des balises meta optimisées en périphérie (edge), sans configuration — rendez-vous sur **[1wayseo.com](https://1wayseo.com)**.
+Ce dépôt est la **méthodologie ouverte**. Si vous souhaitez vérifier une seule page web, connectez-vous à **[SEOHelp](https://seohelp.zhenheai.com)** et lancez un audit de cette page.
 
 ---
 

@@ -67,7 +67,7 @@ npx skills add zhenheco/content-flywheel-skills
 
 ## 대신 해드릴까요?
 
-이 저장소는 **오픈 방법론**입니다. 만약 **자동화되고 호스팅되는 API** — 감사(audit), GEO/SEO 콘텐츠, 그리고 최적화된 메타를 엣지에서 주입하는 자동 수정, 별도 설정 불필요 — 를 원하신다면 **[1wayseo.com](https://1wayseo.com)**으로 가세요.
+이 저장소는 **오픈 방법론**입니다. 웹페이지 하나를 점검하고 싶다면 [SEOHelp](https://seohelp.zhenheai.com)에 로그인하여 해당 페이지의 감사(audit)를 실행하세요.
 
 ---
 

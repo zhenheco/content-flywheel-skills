@@ -67,7 +67,7 @@ Ou simplesmente copie `SKILL.md` + `frameworks/` + `schemas/` para o diretório 
 
 ## Quer que façam por você?
 
-Este repositório é a **metodologia aberta**. Se você preferir uma **API automatizada e hospedada** — auditorias, conteúdo GEO/SEO e correção automática que injeta meta tags otimizadas na edge, sem configuração — acesse **[1wayseo.com](https://1wayseo.com)**.
+Este repositório é a **metodologia aberta**. Se você quiser verificar uma única página da web, faça login no **[SEOHelp](https://seohelp.zhenheai.com)** e execute uma auditoria dessa página.
 
 ---
 

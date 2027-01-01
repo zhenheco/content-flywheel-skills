@@ -65,7 +65,7 @@ Or just copy `SKILL.md` + `frameworks/` + `schemas/` into your agent's skills di
 
 ## Want it done for you?
 
-This repo is the **open methodology**. If you'd rather have an **automated, hosted API** — audits, GEO/SEO content, and auto-fix that injects optimized meta at the edge, no setup — go to **[1wayseo.com](https://1wayseo.com)**.
+This repo is the **open methodology**. If you'd like to check a single web page, sign in at **[SEOHelp](https://seohelp.zhenheai.com)** and run an audit on that page.
 
 ---
 

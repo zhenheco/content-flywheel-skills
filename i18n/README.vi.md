@@ -67,7 +67,7 @@ Hoặc chỉ cần sao chép `SKILL.md` + `frameworks/` + `schemas/` vào thư m
 
 ## Muốn được làm hộ?
 
-Kho lưu trữ này là **phương pháp mã nguồn mở**. Nếu bạn muốn có một **API được lưu trữ, tự động** — kiểm toán, nội dung GEO/SEO, và tự động sửa lỗi để chèn meta đã được tối ưu ngay tại edge, không cần thiết lập — hãy truy cập **[1wayseo.com](https://1wayseo.com)**.
+Kho lưu trữ này là **phương pháp mã nguồn mở**. Nếu bạn muốn kiểm tra một trang web cụ thể (một URL), hãy đăng nhập vào **[SEOHelp](https://seohelp.zhenheai.com)** và chạy audit cho trang đó.
 
 ---
 

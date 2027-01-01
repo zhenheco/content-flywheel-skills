@@ -67,7 +67,7 @@ Atau cukup salin `SKILL.md` + `frameworks/` + `schemas/` ke direktori skill agen
 
 ## Ingin dikerjakan untuk Anda?
 
-Repo ini adalah **metodologi terbuka**. Jika Anda lebih memilih **API terkelola dan ter-hosting** — audit, konten GEO/SEO, dan perbaikan otomatis yang menyuntikkan meta teroptimasi di edge, tanpa penyiapan — kunjungi **[1wayseo.com](https://1wayseo.com)**.
+Repo ini adalah **metodologi terbuka**. Jika Anda ingin memeriksa satu halaman web, masuk ke **[SEOHelp](https://seohelp.zhenheai.com)** lalu jalankan audit untuk halaman tersebut.
 
 ---
 

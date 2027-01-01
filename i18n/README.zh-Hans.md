@@ -67,7 +67,7 @@ npx skills add zhenheco/content-flywheel-skills
 
 ## 想让我们帮你做好？
 
-这个仓库是 **开放的方法论**。如果你更想要一个 **自动化、托管的 API**——审计、GEO/SEO 内容，以及在边缘注入优化后 meta 的自动修复，零配置——请前往 **[1wayseo.com](https://1wayseo.com)**。
+这个仓库是 **开放的方法论**。如果你想检查单个网页，请登录 **[SEOHelp](https://seohelp.zhenheai.com)**，对该网页进行检测。
 
 ---
 
